@@ -1,0 +1,16 @@
+feature,importance
+requests_per_minute,0.20481737607276052
+transaction_velocity,0.20447632404364144
+cards_per_ip,0.13646600266782571
+accounts_per_ip,0.10506603895305883
+transaction_amount,0.10387563407575587
+failed_attempts,0.08305270765273452
+device_change,0.0715132277308949
+location_change,0.0453229958179362
+transaction_type_login,0.017247113307706924
+previous_transaction_amount,0.014273245610832402
+login_status_success,0.008140304870266903
+transaction_type_purchase,0.0028228135096747863
+transaction_type_cash_withdrawal,0.0015124131062343505
+transaction_type_transfer,0.001356083954239514
+transaction_type_online_payment,5.771862643697385e-05

@@ -1,0 +1,28 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Generated datasets
+data/cyber_fraud_events_engineered.csv
+data/cyber_fraud_events_with_risk.csv
+data/cyber_fraud_events_with_rules.csv
+
+# Generated evaluation predictions
+models/model_evaluation_predictions.csv
+
+# Large generated raw datasets
+data/raw/
+data/processed/
+
+# Keep trained model
+!models/cyber_fraud_model.pkl
+
+# Ignore other pickle/joblib files
+models/*.joblib
+models/*.pkl
+!models/cyber_fraud_model.pkl
